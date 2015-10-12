@@ -1,5 +1,13 @@
-Bienvenidos al proyecto pruebas del portafolio de **ACP Dev**.
+**Opciones de Deploy disponibles:**
 
-Para poder publicar debes tener instalado GIT en tu computadora y desde alli realizar las contribuciones las cuales luego revisaremos y publicaremos en el servidor oficial.
+1. _Manual:_
+Local Repository ---> SSH ----> Git Repository ----> SSH ----> Production Repository (?)
 
-Gracias.
+1. _Automatica:_
+Local Repository ---> SSH ----> Git Repository ----> Https ----> Production Repository (Azure)
+
+**Los colaboradores deben:**
+* Tener en cuenta crear el SSH en el equipo local y luego conectarlo con su cuenta de gitHub.
+* Tener siempre presente comentar los cambios realizados para que el lider del proyecto pueda revisar e incluir los cambios en el ambiente de producción.
+
+Cualquier duda escribir al admon.
