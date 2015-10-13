@@ -13,4 +13,8 @@ Local Repository ---> SSH ----> Git Repository ----> SSH ----> Production Reposi
 * Tener en cuenta crear el SSH en el equipo local y luego conectarlo con su cuenta de gitHub.
 * Tener siempre presente comentar los cambios realizados para que el lider del proyecto pueda revisar e incluir los cambios en el ambiente de producción.
 
+Links:
+1. https://portafolioautomatico.herokuapp.com/index.html - Heroku
+2. http://acpdevportafolio.azurewebsites.net/ - Azure
+
 Cualquier duda escribir al admon.
