@@ -1,6 +1,6 @@
 **Opciones de Deploy disponibles:**
 
-1. _Manual:_
+1. _Manual (SSH):_
 Local Repository ---> SSH ----> Git Repository ----> SSH ----> Production Repository (Heroku)
 
 1. Directa:_
