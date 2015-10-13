@@ -14,7 +14,10 @@ Local Repository ---> SSH ----> Git Repository ----> SSH ----> Production Reposi
 * Tener siempre presente comentar los cambios realizados para que el lider del proyecto pueda revisar e incluir los cambios en el ambiente de producción.
 
 Links:
-1. https://portafolioautomatico.herokuapp.com/index.html - Heroku
-2. http://acpdevportafolio.azurewebsites.net/ - Azure
+
+* https://portafolioautomatico.herokuapp.com/index.html - Heroku
+* http://acpdevportafolio.azurewebsites.net/ - Azure
+
+
 
 Cualquier duda escribir al admon.
